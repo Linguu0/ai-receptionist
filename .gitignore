@@ -1,0 +1,12 @@
+# Environments
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Mac OS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/

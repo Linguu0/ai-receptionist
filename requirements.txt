@@ -1,0 +1,6 @@
+pipecat-ai[nvidia,silero,websocket]
+fastapi[standard]
+uvicorn[standard]
+python-dotenv
+twilio
+loguru
